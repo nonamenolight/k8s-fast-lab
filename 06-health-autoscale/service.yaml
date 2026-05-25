@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: health-web
+  namespace: k8s-lab
+spec:
+  selector:
+    app: health-web
+  ports:
+    - name: http
+      port: 80
+      targetPort: 80
+
